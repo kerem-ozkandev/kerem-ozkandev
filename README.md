@@ -1,20 +1,19 @@
 # Kerem Ozkan
 
-Independent developer behind **Korupt Studio**. I build focused, offline-first software that keeps your data on your device.
+Independent app developer. I build small, focused apps with no account and no ads.
 
 ---
 
-### Projects
+### Apps
 
 **odak.**
-An offline-first study companion. My main project.
-[Download on the App Store](https://apps.apple.com/app/focus-by-odak/id6837497899) · Android coming soon · [Privacy Policy](https://kerem-ozkandev.github.io/odak-privacy/)
+A calm Pomodoro timer and study planner.
+[App Store](https://apps.apple.com/app/id6837497899)
 
-**Korupt Studio**
-An independent software workshop and the home of odak.
+**Mint**
+Keeps your bills, rent and subscriptions in one list, entirely on your iPhone.
+[App Store](https://apps.apple.com/app/id6841858845)
 
----
-
-### Stack
-
-`SQLite` · `TypeScript` · `React Native` · `Expo` · `Go` · `templ` · `Tailwind CSS`
+**ÇözAç**
+YKS, LGS ve KPSS adayları için: dikkatini dağıtan uygulamaları kilitler, soru çözünce açar.
+[App Store](https://apps.apple.com/tr/app/id6842320469) · Yakında Google Play'de
