@@ -1,19 +1,10 @@
-# Kerem Ozkan
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/grid-dark.svg">
+  <img src="assets/grid-light.svg" width="100%" alt="Kerem Ozkan">
+</picture>
 
-Independent app developer. I build small, focused apps with no account and no ads.
+I make small apps for iPhone.
 
----
-
-### Apps
-
-**odak.**
-A calm Pomodoro timer and study planner.
-[App Store](https://apps.apple.com/app/id6837497899)
-
-**Mint**
-Keeps your bills, rent and subscriptions in one list, entirely on your iPhone.
-[App Store](https://apps.apple.com/app/id6841858845)
-
-**ÇözAç**
-YKS, LGS ve KPSS adayları için: dikkatini dağıtan uygulamaları kilitler, soru çözünce açar.
-[App Store](https://apps.apple.com/tr/app/id6842320469) · Yakında Google Play'de
+<p align="center">
+<a href="https://apps.apple.com/app/id6837497899"><img src="assets/odak.svg" width="100%" align="top" alt="odak. Pomodoro timer and study planner. App Store"></a><a href="https://apps.apple.com/app/id6841858845"><img src="assets/mint.svg" width="100%" align="top" alt="Mint. Bills, rent and subscriptions in one list. App Store"></a><a href="https://apps.apple.com/tr/app/id6842320469"><img src="assets/cozac.svg" width="100%" align="top" alt="ÇözAç. Uygulamaları kilitler, soru çözünce açar. App Store, yakında Google Play'de"></a>
+</p>
